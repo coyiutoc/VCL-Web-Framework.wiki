@@ -27,7 +27,7 @@ Each object must be pushed onto the timeline variable - this variable is essenti
         timeline: timeline,
     });
 ```
-So in my JND experiment, the general order of my objects is:
+So in my JND experiment, my timeline would be:
 ```
 - Welcome page
 - Instructions page
