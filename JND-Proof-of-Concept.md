@@ -63,7 +63,7 @@ Here is a skeleton of my JND object:
       },
       on_finish: function(){ 
 
-        isCorrect = correctResponse() ? true : false
+        isCorrect = determine if keypress was correct
         save isCorrect to the data object
 
       } 
