@@ -72,7 +72,7 @@ Here is a skeleton of my JND object:
 Some explanation to the jsPsych variables used in the jnd object:
 - `type` : the name of the plugin the object uses
 - `url` : what url to go to for viewing the JND stimuli
-- `choices` : the valid responses to the JND stimuli - either left graph is more correlation ('z') or right graph ('m')
+- `choices` : the valid responses to the JND stimuli - either left graph is more correlated ('z') or right graph ('m') is more correlated
 - `execute_script` : we want the script inside jnd_trial_display.html to execute
 - `response_ends_trial` : this trial will move onto the next page after a response
 - `on_start` : execute this code before commencing the trial
