@@ -1,1 +1,1 @@
-Welcome to the VCL_Correlation_JND_POC wiki!
+Wiki for the JND Proof of Concept. 
