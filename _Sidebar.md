@@ -1,4 +1,4 @@
-[Overview](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Overview)
+- [Overview](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Overview)
 ***
-JsPsych
-- [Introduction to JsPsych](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Introduction-to-JsPsych)
+- JsPsych
+[Introduction to JsPsych](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Introduction-to-JsPsych)
