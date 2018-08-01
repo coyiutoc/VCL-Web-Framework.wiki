@@ -17,4 +17,5 @@ The two libraries primarily used are:
 * [JsPsych RT tutorial](https://www.jspsych.org/tutorials/rt-task/) : highly recommended to get an overview of the JsPsych timeline structure and how to construct objects using plugins. 
 * [Setting up a Node app with JsPsych](https://github.com/Tuuleh/jsPsychBackendStart) : this was used to build the server-side logic of the application.
 * [Getting NPM modules to run client side](https://medium.com/jeremy-keeshin/hello-world-for-javascript-with-npm-modules-in-the-browser-6020f82d1072) : how to package NPM modules so that their functions are accessible client-side. 
+* [D3 example of a scatter plot](http://bl.ocks.org/bunkat/2595950) : example of a simple scatter plot using D3.
 * [Fumeng's Correlation Experiment](https://github.com/TuftsVALT/ranking-correlation/tree/master/experiment) : another lab who ran identical correlation experiments, but with a different tech stack. 
