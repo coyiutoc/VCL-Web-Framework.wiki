@@ -4,3 +4,4 @@
   * [Plugins](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Plugins)
 * **Application**
   * [Project Structure](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Project-Structure)
+  * [Custom Plugins](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Custom-Plugins)
