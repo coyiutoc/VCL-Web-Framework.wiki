@@ -53,4 +53,4 @@ jsPsych.init({
         timeline: timeline
 });
 ```
-To view a full timeline with its accompanying objects, the files `public/views/jnd_experiment.html` and `public/views/stevens_experiment.html` both contain all the timeline logic for their respective experiments. 
+To view a full timeline with its accompanying objects, the files `public/scripts/timelines/jnd_timeline.js` and `public/scripts/timelines/stevens_timeline.js` both contain all the timeline logic for their respective experiments. 
