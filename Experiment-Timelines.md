@@ -34,7 +34,7 @@ All variables in CAPITALS are constant values that were extracted from the input
 Within the trial object, all computations for distributions and constants are performed in the `on_start()` function. This means that prior to a trial executing, we perform ALL operations detailed in this function. This trial object can be found on line 123 in `scripts/experiments/stevens.js`. 
 
 In general, this is what is executed:
-```
+```javascript
 on_start: function(){
 
   // Retrieve the constants (i.e variables listed in the section below) for the given subcondition index i
@@ -71,7 +71,7 @@ on_start: function(){
 
   // Randomize position of the low/high correlations to be either left/right
   // and keep these positions constant for a given subcondition
-  if (this is the first trial of subcondition i){
+  if (is_last_trial_of_subcondition(i)){
     var result = randomize_position(high_coordinates, low_coordinates);
   }
   
@@ -79,13 +79,14 @@ on_start: function(){
   left_coordinates = result.left;
   right_coordinates = result.right; 
   middle_coordinates = estimated_coordinates;
+
 } 
 ```
 
 ### >> Generating the Estimated Correlation:
 Below is the pseudocode for how the estimated correlation value is generated for a given trial. 
 
-```
+```javascript
 var MAX_STEP_INTERVAL = 10;
 
 function update_estimated_correlation(trial, constants, last_trial){
@@ -93,7 +94,7 @@ function update_estimated_correlation(trial, constants, last_trial){
   var estimated_correlation;
 
   // If this is the first trial, we need to initialize the middle correlation value
-  if (this is the first trial){
+  if (this_is_the_first_trial()){
     estimated_correlation = Math.random() < 0.5 ? constants.LOW_REF : constants.HIGH_REF;
     trial.data.step_size = (constants.HIGH_REF - constants.LOW_REF) / MAX_STEP_INTERVAL;
   }
@@ -117,6 +118,7 @@ function update_estimated_correlation(trial, constants, last_trial){
   }
 
   return estimated_correlation;
+}
 ```
 
 ### >> Constants: 
