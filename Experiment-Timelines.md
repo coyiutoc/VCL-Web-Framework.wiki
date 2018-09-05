@@ -1,10 +1,29 @@
 This page outlines the timelines of the JND and Stevens experiments, particularly describing the details of each trial and how subsequent trials are calculated.
 
 All variables in CAPITALS are constant values that were extracted from the input foundational jnd/stevens excel sheets. 
+***
+[JND Timeline](#JND) | [Stevens Timeline](#Stevens)
+***
 
 ## JND
 
-[ TO DO ]
+### >> General Timeline:
+
+```
+- Display instructions
+- Ready screen
+- Display JND practice trials {
+    For a given JND experiment, continue to display trials if: 
+    - There are still more practice subconditions
+  }  
+- Stop screen
+- Ready screen
+- Display JND test trials {
+    For a given JND experiment, continue to display trials if: 
+    - There are still more test subconditions
+  }  
+- Stop screen with data download options
+```
 
 ## Stevens
 
