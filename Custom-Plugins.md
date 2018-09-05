@@ -1,4 +1,4 @@
-This is a running list of the custom plugins created for the project. 
+This is a running list of the custom JsPsych plugins created for the project. 
 
 ## external-html-keyboard-response
 
