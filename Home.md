@@ -9,9 +9,10 @@ Currently, the application runs as a Node.js application. Although the bulk of t
 ### >> Javascript Libraries
 
 The two libraries primarily used are:
-* [jsPsych](https://www.jspsych.org/) : library designed for running psychological experiments in the browser.
+* [jsPsych v6.0.3](https://www.jspsych.org/) : library designed for running psychological experiments in the browser.
   * jsPsych is a highly convenient library due to its extensive collection of 'plugins' - essentially, a plugin defines a type of task within the experiment, and greatly streamlines the code needed to display stimuli and process data.
-* [D3](https://d3js.org/) : powerful visualization library, and will primarily be used for stimuli generation.
+  * Note - manually added fix from [here](https://github.com/jspsych/jsPsych/issues/532#issuecomment-394291029) for external-html plugin. If updating version, v6.0.4 also has the fix, so there should be no issues. 
+* [D3 v4](https://d3js.org/) : powerful visualization library, and will primarily be used for stimuli generation.
 
 ## Tutorials and Resources
 * [JsPsych RT tutorial](https://www.jspsych.org/tutorials/rt-task/) : highly recommended to get an overview of the JsPsych timeline structure and how to construct objects using plugins. 
