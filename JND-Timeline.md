@@ -1,5 +1,3 @@
-## JND Timeline
-
 ### >> General Timeline:
 
 ```
