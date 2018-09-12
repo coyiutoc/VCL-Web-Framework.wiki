@@ -8,14 +8,17 @@ The tentative project structure within `VCL_POC/public` looks like this:
   + timelines
      - jnd_timeline.js
      - stevens_timeline.js
-  - experiment_helpers.js
-  - foundational_data_generator.js
-  - gaussian_distribution_generator.js
-  - latin_square_generator.js
+  + helpers
+     - experiment_helpers.js
+  + generators
+     - foundational_data_generator.js
+     - gaussian_distribution_generator.js
+     - latin_square_generator.js
 + styles
 + views
   + jnd
-    - jnd_experiment.html
+    - jnd_experiment_scatter.html
+    - jnd_experiment_strip.html
     - jnd_trial_display.html
   + stevens
     - stevens_experiment.html
@@ -32,11 +35,11 @@ To breakdown what these files are involved in and how they interact with each ot
     * Acts as the "model" class for their respective experiments. 
     * Contains all of the logic involved in running a trial (i.e calculates values needed for distribution generation, computes new R values depending on previous trial input etc.). 
     * Handles data saving, aggregation and export. 
-  * `scripts/experiment_helpers.js` and `scripts/____generator.js` files
+    * Contains the D3-specific code for rendering graphs depending on graph type (i.e scatter, strip).
+  * `scripts/helpers/` and `scripts/generators` files
     * Contains helper methods used across all experiment types. 
 * HTML:
   * `views/jnd/jnd_experiment.html` and `views/stevens/stevens_experiment.html`
     * Will run the timelines for their respective experiments. 
   * `views/jnd/jnd_trial_display.html` and `views/stevens/stevens_trial_display.html`
-    * Contain the D3 code used to generate the graphs. 
-    * Uses the distributions generated from the `_timeline.js` scripts. 
+    * D3 graphs will be loaded and displayed here. 
