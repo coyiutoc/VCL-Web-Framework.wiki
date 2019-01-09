@@ -4,7 +4,7 @@ This wiki is meant to serve as documentation for the steps involved in the migra
 ## Tech Stack
 
 ### >> Node.js
-Currently, the application runs as a Node.js application. Although the bulk of the code runs on the client side due to the nature of jsPsych, we can take advantage of npm modules that come with Node applications. For example, the application is using npm module `latinSquare` for balancing the order of subconditions. 
+Currently, the application runs as a Node.js application. Although the bulk of the code runs on the client side due to the nature of jsPsych, we can take advantage of npm modules that come with Node applications.
 
 ### >> Javascript Libraries
 
