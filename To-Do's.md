@@ -4,7 +4,7 @@
 - ~~Square and Circle, randomized position~~
 - Multiple shapes
 
-### [Jan. 20] **Sizes** → both on JND and Stevens
+### [Jan. 20] **Sizes** [ring]
 - Rings
   - NOTE: called “RingStripPlot” in Java codebase; y is the radius; x is position
   - Reduced Density Rings
@@ -24,7 +24,7 @@
 - IsoLuminance Rainbow 
 - IsoLuminance Red-Green 
 
-### [TBD] **Line Orientation**
+### [TBD] **Line Orientation** [line?? new kind?]
 - Fixed Height
 - Fixed Length
 - Random Length
