@@ -1,13 +1,15 @@
 ## To-Do List
 
-### [Jan. 10] **Tina's Shape Conditions**
-- Square and Circle, randomized position
-- New shapes 
+### [Jan. 10-14] **Tina's Shape Conditions**
+- ~~Square and Circle, randomized position~~
+- Multiple shapes
 
 ### [Jan. 20] **Sizes** → both on JND and Stevens
-- Rings → “RingStripPlot” in Java codebase; y is the radius; x is position
+- Rings
+  - NOTE: called “RingStripPlot” in Java codebase; y is the radius; x is position
   - Reduced Density Rings
-- Regular Density Line Length → “LineLengthStripPlot” [on a branch, not merged on master] 
+- Regular Density Line Length
+  - NOTE: called “LineLengthStripPlot” in Java codebase; is on Kim's branch, not merged on master
 
 ### [TBD] **Luminance** [strip]
 - Gamma 1  
