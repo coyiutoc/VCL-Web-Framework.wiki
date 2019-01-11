@@ -2,7 +2,7 @@
 
 ### [Jan. 10-14] **Tina's Shape Conditions**
 - ~~Square and Circle, randomized position~~
-- Multiple shapes
+- ~~Multiple shape conditions x4~~
 
 ### [Jan. 20] **Sizes** [ring]
 - Rings
