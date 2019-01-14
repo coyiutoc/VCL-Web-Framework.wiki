@@ -2,7 +2,10 @@
 
 ### [Jan. 10-14] **Tina's Shape Conditions**
 - ~~Square and Circle, randomized position~~
-- ~~Multiple shape conditions x4~~
+- ~~Multiple shape conditions x4 Group 1~~
+- ~~Multiple shape conditions x3 Group 2~~
+
+BRANCH: [jnd_shapes](https://github.com/coyiutoc/VCL-Web-Framework/tree/users/coyiutoc/jnd_shapes)
 
 ### [Jan. 20] **Sizes** [ring]
 - Rings
