@@ -7,7 +7,7 @@
 
 BRANCH: [jnd_shapes](https://github.com/coyiutoc/VCL-Web-Framework/tree/users/coyiutoc/jnd_shapes)
 
-### [Jan. 20] **Sizes** [ring]
+### [Jan. 20] **Sizes** [ring] - FOUNDATIONAL
 - Rings
   - NOTE: called “RingStripPlot” in Java codebase; y is the radius; x is position
   - Reduced Density Rings
