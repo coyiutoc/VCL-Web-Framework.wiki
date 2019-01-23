@@ -5,11 +5,11 @@
 - ~~Multiple shape conditions x4 Group 1~~
 - ~~Multiple shape conditions x3 Group 2~~
 
-### [Jan. 20] **Sizes** [ring] - FOUNDATIONAL
-- Rings
+### [Jan. 20] **Sizes** [ring] (Foundational)
+- ~~Ring~~
   - NOTE: called “RingStripPlot” in Java codebase; y is the radius; x is position
   - Reduced Density Rings
-- Regular Density Line Length
+- ~~Regular Density Line Length~~
   - NOTE: called “LineLengthStripPlot” in Java codebase; is on Kim's branch, not merged on master
 
 ### [TBD] **Luminance** [strip]
