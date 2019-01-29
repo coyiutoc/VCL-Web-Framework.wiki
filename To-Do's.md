@@ -7,10 +7,13 @@
 
 ### [Jan. 20] **Sizes** [ring] (Foundational)
 - ~~Ring~~
-  - NOTE: called “RingStripPlot” in Java codebase; y is the radius; x is position
-  - Reduced Density Rings
+  - ~~NOTE: called “RingStripPlot” in Java codebase; y is the radius; x is position~~
+  - ~~Reduced Density Rings~~
 - ~~Regular Density Line Length~~
-  - NOTE: called “LineLengthStripPlot” in Java codebase; is on Kim's branch, not merged on master
+  - ~~NOTE: called “LineLengthStripPlot” in Java codebase; is on Kim's branch, not merged on master~~
+
+### [Feb. 4] **Estimation** [Shapes] 
+- [Specifications Here](https://github.com/coyiutoc/VCL-Web-Framework/wiki/New-Condition-Specifications)
 
 ### [TBD] **Luminance** [strip]
 - Gamma 1  
