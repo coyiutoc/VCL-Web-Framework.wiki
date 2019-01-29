@@ -1,11 +1,11 @@
 ## To-Do List
 
-### [Jan. 10-14] **Tina's Shape Conditions**
+~~### [Jan. 10-14] **Tina's Shape Conditions**~~
 - ~~Square and Circle, randomized position~~
 - ~~Multiple shape conditions x4 Group 1~~
 - ~~Multiple shape conditions x3 Group 2~~
 
-### [Jan. 20] **Sizes** [ring] (Foundational)
+~~### [Jan. 20] **Sizes** [ring] (Foundational)~~
 - ~~Ring~~
   - ~~NOTE: called “RingStripPlot” in Java codebase; y is the radius; x is position~~
   - ~~Reduced Density Rings~~
