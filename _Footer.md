@@ -1,1 +1,0 @@
-[JND Timeline](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/JND-Timeline) | [Stevens Timeline](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Stevens-Timeline)
