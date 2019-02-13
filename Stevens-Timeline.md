@@ -1,5 +1,45 @@
-### >> General Timeline:
+# Stevens
 
+- **Task**: Discrimination
+- **Method**: Estimation w/ Bisection
+- **Method Properties**: Latin-Square balancing
+- **Stimuli Type**: Scatter, ring, or strip plots
+
+The Stevens experiment presents users with 3 plots. The task involves having to adjust the correlation of the middle plot by pressing the "z" or "m" keys to increase or decrease the correlation respectively. The goal is to adjust the middle plot so that its correlation is a midpoint between the 2 other plots. 
+
+## Specifications
+
+**_**Note that all CAPPED variables are constants taken from the excel sheets/data file.**_**
+
+### Practice Procedure
+
+- We choose the first **4** subconditions of the data constants (prior to any balancing being done on the subconditions). It otherwise follows the same procedure like the test detailed below.
+- Exclusion criteria is calculated during the practice procedure. 2 values are calculated at the end of every subcondition, then stored to be displayed to the researcher who will then determine whether the participant should be excluded or not. 
+  - We calculate standard deviation using the estimated correlations at the end of a trial (e.g. the value when the user hits space bar).
+  - To calculate anchoring, summate the final estimated correlation values for when the trial started with the LOW_REF for the middle plot, and the values for when the trial started with the HIGH_REF for the middle plot. So there would be 2 values for when the user started on LOW_REF, and 2 values for when the user started on HIGH_REF. Then take the absolute difference between these 2 sums.
+    - `anchoring_value = Math.abs(high_ref_trial_sum - low_ref_trial_sum)`
+  - So essentially, there will be 4 sets of anchoring and standard deviation values. 
+  - A subcondition is flagged if the anchoring value > 0.5 or if the standard deviation is > 0.2. 
+
+### Test Procedure
+- A subcondition's structure is "nested" in a sense, in which the user has **4** tries (TRIALS_PER_ROUND) to set the middle graph to be the midpoint between the two other plots. 
+  - For example: let us say a subcondition is defined to have a high correlation (HIGH_REF) of 1.0 and a low correlation (LOW_REF) of 0. These are the R values for the two comparison plots. However, the starting value for the middle plot (the one that participants adjust) will alternate between starting off as the HIGH_REF or LOW_REF.
+     - Trial 1: middle graph's starting correlation = LOW_REF
+     - Trial 2: middle graph's starting correlation = HIGH_REF
+     - Trial 3: middle graph's starting correlation = LOW_REF
+     - Trial 4: middle graph's starting correlation = HIGH_REF
+  - A trial is defined as a series of presentations using the HIGH_REF and LOW_REF values, in which the position of the HIGH_REF and LOW_REF distributions are constant (e.g. in Round 1: right graph = HIGH_REF, left graph = LOW_REF). The positioning of whether the left/right plots get which distribution is random **across** trials, but **consistent** within a trial. So Round 2 might have the right graph = LOW_REF and left graph = HIGH_REF instead.
+     - Within a given trial, the user can use the "z" or "m" keys to decrease or increase respectively the correlation of the middle graph. Once the user believes that their middle correlation is a midpoint between the two straddling graphs, they hit _spacebar_ to lock in their answer. So this process happens 4 times, with (a) the middle graph alternating between taking the LOW or HIGH_REF, and (b) the straddling graphs randomizing in position in terms of whether the left or right get the HIGH and LOW_REF correlations.
+   - To calculate the estimated correlation with respect to the key press (e.g. they want to increase or decrease the correlation), the following formulas apply:
+     - `step_size = (HIGH_REF - LOW_REF) / MAX_STEP_INTERVAL`
+     - If increasing the correlation, `estimated_correlation = Math.min(HIGH_REF, last trial's estimated correlation + (Math.random() * step_size)`
+     - If decreasing the correlation, `estimated_correlation = Math.max(LOW_REF, last trial's estimated correlation - (Math.random() * step_size)`
+   - Within a given trial, all the distributions will **refresh** (e.g. new distributions will be generated using the HIGH_REF, LOW_REF and estimated correlation values) with a refresh rate defined by REGEN_RATE. 
+- Distributions used are gaussian. The manner in which the distribution is plotted varies depending on the type of plot. For example:
+   - For a conventional strip, the x coordinate defines the horizontal translation while the y coordinate determines the height of the "strip".
+   - For a conventional ring, the x coordinate defines the horizontal translation while the y coordinate determines the radius of the "ring".
+
+## JsPsych Timeline
 ```
 - Display instructions
 - Ready screen
