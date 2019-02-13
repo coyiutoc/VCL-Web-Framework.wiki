@@ -5,7 +5,7 @@
   * [Plugins](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Plugins)
 * **Application**
   * Specifications
-    * [Architecture](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Specifications)
+    * [Architecture](https://github.com/coyiutoc/VCL-Web-Framework/wiki/Architecture-Specifications)
     * [New Conditions](https://github.com/coyiutoc/VCL-Web-Framework/wiki/New-Condition-Specifications)
   * [Project Structure](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Project-Structure)
   * Experiments
