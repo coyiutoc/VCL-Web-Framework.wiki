@@ -11,7 +11,7 @@ The JND experiment essentially presents users with 2 plots, one with a higher co
 
 **_**Note that all CAPPED variables are constants taken from the excel sheets/data file.**_**
 
-- For a given subcondition, there are at minimum 24 trials and at maximum 52. Once a user has reached the 24th trial, we start computing for convergence by calculating an F-value to see if is lower than the threshold. 
+- For a given subcondition, there are at minimum 24 trials and at maximum 52. Once a user has reached the 24th trial, we start computing for convergence by calculating an F-value to see if it is lower than the threshold. 
   - If the F-value is < `(1-CONVERGENCE_THRESHOLD)`, then the current subcondition ends, and proceeds to the next subcondition.
   - If the F-value is >= `(1-CONVERGENCE_THRESHOLD)`, then the trials continue.
 
