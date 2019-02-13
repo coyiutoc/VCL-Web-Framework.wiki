@@ -1,4 +1,4 @@
-Timeline pages of the JND and Stevens experiments describe the details of each trial and how subsequent trials are calculated in pseudocode. 
+Timeline pages describe the details of each experiment in terms of how every trial is generated, along with pseudocode to illustrate how it is set up programatically. 
 
-All variables in CAPITALS are constant values that were extracted from the input foundational jnd/stevens excel sheets. 
+All variables in CAPITALS are constant values that were extracted from the input excel sheets. 
 
