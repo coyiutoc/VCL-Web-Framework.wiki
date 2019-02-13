@@ -1,3 +1,32 @@
+# JND
+
+- **Task**: Discrimination
+- **Method**: Forced choice with Staircase
+- **Method Properties**: Latin-Square balancing
+- **Stimuli Type**: Scatter, ring, or strip plots
+
+The JND experiment essentially presents users with 2 plots, one with a higher correlation than the other. The user then must choose the graph with the higher correlation by pressing the "z" or "m" keys to select the left or right graphs respectively.
+
+## Specifications
+
+**Note that all CAPPED variables are constants taken from the excel sheets/data file.
+
+- For a given subcondition's trial:
+  - The BASE_CORRELATION for that subcondition will be used to calculate the distribution of one plot, but we need to calculate the adjusted correlation.
+    - At the first presentation of a trial, there is a need to compute the adjusted correlation. 
+      - If converging from above, we calculate it by: `Math.min(MAX_CORRELATION, BASE_CORRELATION + INITIAL_DIFFERENCE)`
+      - If converging from below, we calculate it by: `Math.min(MAX_CORRELATION, BASE_CORRELATION + INITIAL_DIFFERENCE)`
+    - If this is NOT the first presentation of a trial, then use the **staircase method** to calculate the adjusted correlation. 
+      - If converging from above:
+        - If the **previous** trial was correct, adjusted correlation = `Math.max(INITIAL_DIFFERENCE, previous adjusted correlation - MAX_STEP_SIZE)`
+        - If the **previous** trial was incorrect, adjusted correlation = `Math.min(MAX_CORRELATION, previous adjusted correlation + MAX_STEP_SIZE * INCORRECT_MULTIPLIER)`
+      - If converging from below:
+        - If the **previous** trial was correct, adjusted correlation = `Math.min(INITIAL_DIFFERENCE, previous adjusted correlation + MAX_STEP_SIZE)`
+        - If the **previous** trial was incorrect, adjusted correlation = `Math.max(MIN_CORRELATION, previous adjusted correlation - MAX_STEP_SIZE * INCORRECT_MULTIPLIER)`
+
+  
+
+## JsPsych Timeline
 ### >> General Timeline:
 
 ```
