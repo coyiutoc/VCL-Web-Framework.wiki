@@ -9,22 +9,34 @@ The JND experiment essentially presents users with 2 plots, one with a higher co
 
 ## Specifications
 
-**Note that all CAPPED variables are constants taken from the excel sheets/data file.
+**_**Note that all CAPPED variables are constants taken from the excel sheets/data file.**_**
 
+- For a given subcondition, there are at minimum 24 trials and at maximum 52. Once a user has reached the 24th trial, we start computing for convergence by calculating an F-value to see if is lower than the threshold. 
+  - If the F-value is < `(1-CONVERGENCE_THRESHOLD)`, then the current subcondition ends, and proceeds to the next subcondition.
+  - If the F-value is >= `(1-CONVERGENCE_THRESHOLD)`, then the trials continue.
+
+### Practice Procedure
+
+- We choose 4 subconditions randomly, and let the participant run through those. It otherwise follows the same procedure like the test detailed below.
+
+### Test Procedure
 - For a given subcondition's trial:
-  - The BASE_CORRELATION for that subcondition will be used to calculate the distribution of one plot, but we need to calculate the adjusted correlation.
-    - At the first presentation of a trial, there is a need to compute the adjusted correlation. 
+  - The BASE_CORRELATION for that subcondition will be used to calculate the distribution of one plot, but we need to calculate the adjusted correlation on a trial-by-trial basis.
+    - _At the first presentation of a trial_, there is a need to compute the adjusted correlation. 
       - If converging from above, we calculate it by: `Math.min(MAX_CORRELATION, BASE_CORRELATION + INITIAL_DIFFERENCE)`
       - If converging from below, we calculate it by: `Math.min(MAX_CORRELATION, BASE_CORRELATION + INITIAL_DIFFERENCE)`
-    - If this is NOT the first presentation of a trial, then use the **staircase method** to calculate the adjusted correlation. 
+    - _If this is NOT the first presentation of a trial_, then use the **staircase method** to calculate the adjusted correlation. 
       - If converging from above:
         - If the **previous** trial was correct, adjusted correlation = `Math.max(INITIAL_DIFFERENCE, previous adjusted correlation - MAX_STEP_SIZE)`
         - If the **previous** trial was incorrect, adjusted correlation = `Math.min(MAX_CORRELATION, previous adjusted correlation + MAX_STEP_SIZE * INCORRECT_MULTIPLIER)`
       - If converging from below:
         - If the **previous** trial was correct, adjusted correlation = `Math.min(INITIAL_DIFFERENCE, previous adjusted correlation + MAX_STEP_SIZE)`
         - If the **previous** trial was incorrect, adjusted correlation = `Math.max(MIN_CORRELATION, previous adjusted correlation - MAX_STEP_SIZE * INCORRECT_MULTIPLIER)`
-
-  
+   - Generate a gaussian distribution using the BASE_CORRELATION and adjusted correlation.
+   - Plot each distribution onto a separate plot, and randomize whether the right/left plots get the base or adjusted correlation. The manner in which the distribution is plotted varies depending on the type of plot. For example:
+       - For a conventional strip, the x coordinate defines the horizontal translation while the y coordinate determines the height of the "strip".
+       - For a conventional ring, the x coordinate defines the horizontal translation while the y coordinate determines the radius of the "ring".
+   - A user can make keyboard inputs with the "z" or "m" keys. "z" corresponds to the left graph, "m" corresponds to the right graph.
 
 ## JsPsych Timeline
 ### >> General Timeline:
