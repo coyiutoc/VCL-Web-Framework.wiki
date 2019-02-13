@@ -8,8 +8,9 @@
     * [Architecture](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Specifications)
     * [New Conditions](https://github.com/coyiutoc/VCL-Web-Framework/wiki/New-Condition-Specifications)
   * [Project Structure](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Project-Structure)
-  * [Experiments](https://github.com/coyiutoc/VCL-Web-Framework/wiki/Experiments)
-     * [Experiment Timelines](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Experiment-Timelines)
+  * Experiments
+     * [Terminology](https://github.com/coyiutoc/VCL-Web-Framework/wiki/Experiments)
+     * [Timelines](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Experiment-Timelines)
         * [JND](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/JND-Timeline)
         * [Stevens](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Stevens-Timeline)
   * [Custom Plugins](https://github.com/coyiutoc/VCL_Correlation_POC/wiki/Custom-Plugins)
