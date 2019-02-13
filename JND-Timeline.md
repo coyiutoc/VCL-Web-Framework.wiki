@@ -24,7 +24,7 @@ The JND experiment essentially presents users with 2 plots, one with a higher co
   - The BASE_CORRELATION for that subcondition will be used to calculate the distribution of one plot, but we need to calculate the adjusted correlation on a trial-by-trial basis.
     - _At the first presentation of a trial_, there is a need to compute the adjusted correlation. 
       - If converging from above, we calculate it by: `Math.min(MAX_CORRELATION, BASE_CORRELATION + INITIAL_DIFFERENCE)`
-      - If converging from below, we calculate it by: `Math.min(MAX_CORRELATION, BASE_CORRELATION + INITIAL_DIFFERENCE)`
+      - If converging from below, we calculate it by: `Math.max(MAX_CORRELATION, BASE_CORRELATION - INITIAL_DIFFERENCE)`
     - _If this is NOT the first presentation of a trial_, then use the **staircase method** to calculate the adjusted correlation. 
       - If converging from above:
         - If the **previous** trial was correct, adjusted correlation = `Math.max(INITIAL_DIFFERENCE, previous adjusted correlation - MAX_STEP_SIZE)`
