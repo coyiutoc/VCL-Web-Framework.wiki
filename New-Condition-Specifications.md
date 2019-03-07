@@ -1,6 +1,6 @@
 Specifications for all new conditions on the web framework.
 
-## Shape Estimation Condition
+## Size Estimation Condition
 ***DUE:*** February 11
 
 ***RESEARCHER/POINT PEOPLE:*** Madison & Tina
